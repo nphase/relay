@@ -1,0 +1,25 @@
+services:
+  relay:
+    image: relay:2.0.0
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      APP_ORIGIN: ${APP_ORIGIN:?Set the HTTPS origin}
+      MAIL_FROM: ${MAIL_FROM:?Set a verified sender}
+      RESEND_API_KEY: ${RESEND_API_KEY:?Set the Resend secret}
+      DATABASE_URL: ${DATABASE_URL:?Set the restricted relay_app connection URL}
+      REDIS_URL: ${REDIS_URL:?Set the private Redis connection URL}
+      S3_BUCKET: ${S3_BUCKET:?Set a private bucket}
+      S3_ENDPOINT: ${S3_ENDPOINT:-}
+      AWS_REGION: ${AWS_REGION:?Set the S3 region}
+      AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID:-}
+      AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY:-}
+      AWS_SESSION_TOKEN: ${AWS_SESSION_TOKEN:-}
+      OAUTH_CLIENTS: ${OAUTH_CLIENTS:?Set the registered client map}
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+    stop_grace_period: 35s

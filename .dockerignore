@@ -1,0 +1,13 @@
+*
+!Dockerfile
+!package*.json
+!start.mjs
+!web.mjs
+!domain.mjs
+!cloud/
+!cloud/*.mjs
+!cloud/schema.sql
+cloud/*check.mjs
+cloud/fixture.mjs
+!public/
+!public/**

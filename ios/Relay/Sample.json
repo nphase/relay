@@ -1,0 +1,526 @@
+{
+  "user": "Alex Morgan",
+  "projects": [
+    {
+      "id": 1,
+      "name": "Product launch",
+      "context": "Northstar",
+      "workspace": "845d095028292641fc9a946dcf4a9e1e615aaccdc4e28dc49378e00f3e989943",
+      "owner": true,
+      "role": "Admin",
+      "teams": [
+        "Product",
+        "Design",
+        "Engineering",
+        "Marketing"
+      ],
+      "columns": [
+        "To do",
+        "In progress",
+        "In review",
+        "Done"
+      ],
+      "people": [
+        "Alex Morgan",
+        "Maya Chen",
+        "Noah Park",
+        "Olivia Reed",
+        "Leo Diaz"
+      ],
+      "cards": [
+        {
+          "id": 1,
+          "title": "Map onboarding flow",
+          "team": "Design",
+          "person": 1,
+          "status": 0,
+          "date": "2026-06-12",
+          "notes": "",
+          "items": [
+            {
+              "text": "Agree on scope",
+              "done": false
+            },
+            {
+              "text": "Prepare first draft",
+              "done": false
+            }
+          ],
+          "specification": {
+            "requirements": "Let new members choose a workspace, join a team and create their first card. Save progress between visits.",
+            "acceptance": "A returning member resumes at the last completed step. Keyboard users can finish every step without a mouse.",
+            "reference": ""
+          },
+          "assignee": "Maya Chen",
+          "version": 1,
+          "comments": [
+            {
+              "user": "Maya Chen",
+              "text": "Let’s check the first-run experience with a new teammate.",
+              "at": 1780588800000
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Audit mobile navigation",
+          "team": "Product",
+          "person": 0,
+          "status": 0,
+          "date": "2026-06-14",
+          "notes": "",
+          "items": [
+            {
+              "text": "Agree on scope",
+              "done": false
+            },
+            {
+              "text": "Prepare first draft",
+              "done": false
+            },
+            {
+              "text": "Review with team",
+              "done": false
+            }
+          ],
+          "assignee": "Alex Morgan",
+          "version": 1,
+          "comments": []
+        },
+        {
+          "id": 3,
+          "title": "Define analytics events",
+          "team": "Engineering",
+          "person": 2,
+          "status": 0,
+          "date": "2026-06-16",
+          "notes": "",
+          "items": [],
+          "assignee": "Noah Park",
+          "version": 1,
+          "comments": []
+        },
+        {
+          "id": 4,
+          "title": "Draft release notes",
+          "team": "Marketing",
+          "person": 3,
+          "status": 0,
+          "date": "2026-06-18",
+          "notes": "",
+          "items": [
+            {
+              "text": "Agree on scope",
+              "done": false
+            }
+          ],
+          "assignee": "Olivia Reed",
+          "version": 1,
+          "comments": []
+        },
+        {
+          "id": 5,
+          "title": "Launch page visuals",
+          "team": "Design",
+          "person": 1,
+          "status": 1,
+          "cover": "hills",
+          "date": "2026-06-10",
+          "notes": "",
+          "items": [
+            {
+              "text": "Agree on scope",
+              "done": true
+            },
+            {
+              "text": "Prepare first draft",
+              "done": false
+            },
+            {
+              "text": "Review with team",
+              "done": false
+            }
+          ],
+          "assignee": "Maya Chen",
+          "version": 1,
+          "comments": []
+        },
+        {
+          "id": 6,
+          "title": "Build sign-up API",
+          "team": "Engineering",
+          "person": 2,
+          "status": 1,
+          "date": "2026-06-11",
+          "notes": "",
+          "items": [
+            {
+              "text": "Agree on scope",
+              "done": true
+            },
+            {
+              "text": "Prepare first draft",
+              "done": false
+            },
+            {
+              "text": "Review with team",
+              "done": false
+            },
+            {
+              "text": "Share handoff",
+              "done": false
+            }
+          ],
+          "assignee": "Noah Park",
+          "version": 1,
+          "comments": []
+        },
+        {
+          "id": 7,
+          "title": "Prepare beta survey",
+          "team": "Product",
+          "person": 0,
+          "status": 1,
+          "date": "2026-06-13",
+          "notes": "",
+          "items": [
+            {
+              "text": "Agree on scope",
+              "done": true
+            },
+            {
+              "text": "Prepare first draft",
+              "done": false
+            }
+          ],
+          "assignee": "Alex Morgan",
+          "version": 1,
+          "comments": []
+        },
+        {
+          "id": 8,
+          "title": "Review pricing copy",
+          "team": "Marketing",
+          "person": 3,
+          "status": 2,
+          "date": "2026-06-09",
+          "notes": "",
+          "items": [
+            {
+              "text": "Agree on scope",
+              "done": true
+            },
+            {
+              "text": "Prepare first draft",
+              "done": true
+            }
+          ],
+          "assignee": "Olivia Reed",
+          "version": 1,
+          "comments": []
+        },
+        {
+          "id": 9,
+          "title": "Dashboard components",
+          "team": "Design",
+          "person": 4,
+          "status": 2,
+          "cover": "tiles",
+          "date": "2026-06-10",
+          "notes": "",
+          "items": [
+            {
+              "text": "Agree on scope",
+              "done": true
+            },
+            {
+              "text": "Prepare first draft",
+              "done": true
+            },
+            {
+              "text": "Review with team",
+              "done": false
+            }
+          ],
+          "assignee": "Leo Diaz",
+          "version": 1,
+          "comments": []
+        },
+        {
+          "id": 10,
+          "title": "Check OAuth scopes",
+          "team": "Engineering",
+          "person": 2,
+          "status": 2,
+          "date": "2026-06-12",
+          "notes": "",
+          "items": [
+            {
+              "text": "Agree on scope",
+              "done": true
+            }
+          ],
+          "assignee": "Noah Park",
+          "version": 1,
+          "comments": []
+        },
+        {
+          "id": 11,
+          "title": "Finalize launch brief",
+          "team": "Product",
+          "person": 0,
+          "status": 3,
+          "date": "2026-06-05",
+          "notes": "",
+          "items": [
+            {
+              "text": "Agree on scope",
+              "done": true
+            },
+            {
+              "text": "Prepare first draft",
+              "done": true
+            },
+            {
+              "text": "Review with team",
+              "done": true
+            }
+          ],
+          "assignee": "Alex Morgan",
+          "version": 1,
+          "comments": []
+        },
+        {
+          "id": 12,
+          "title": "Set up staging environment",
+          "team": "Engineering",
+          "person": 2,
+          "status": 3,
+          "date": "2026-06-06",
+          "notes": "",
+          "items": [
+            {
+              "text": "Agree on scope",
+              "done": true
+            },
+            {
+              "text": "Prepare first draft",
+              "done": true
+            }
+          ],
+          "assignee": "Noah Park",
+          "version": 1,
+          "comments": []
+        },
+        {
+          "id": 13,
+          "title": "Brand guidelines",
+          "team": "Design",
+          "person": 1,
+          "status": 3,
+          "date": "2026-06-08",
+          "notes": "",
+          "items": [],
+          "assignee": "Maya Chen",
+          "version": 1,
+          "comments": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Website refresh",
+      "context": "Northstar",
+      "workspace": "845d095028292641fc9a946dcf4a9e1e615aaccdc4e28dc49378e00f3e989943",
+      "owner": true,
+      "role": "Admin",
+      "teams": [
+        "Product",
+        "Design",
+        "Engineering",
+        "Marketing"
+      ],
+      "columns": [
+        "To do",
+        "In progress",
+        "In review",
+        "Done"
+      ],
+      "people": [
+        "Alex Morgan",
+        "Maya Chen",
+        "Noah Park",
+        "Olivia Reed",
+        "Leo Diaz"
+      ],
+      "cards": [
+        {
+          "id": 101,
+          "title": "Plan website refresh",
+          "team": "Product",
+          "person": 0,
+          "status": 0,
+          "date": "2026-06-15",
+          "notes": "",
+          "items": [
+            {
+              "text": "Agree on scope",
+              "done": false
+            },
+            {
+              "text": "Prepare first draft",
+              "done": false
+            }
+          ],
+          "assignee": "Alex Morgan",
+          "version": 1,
+          "comments": []
+        },
+        {
+          "id": 102,
+          "title": "Research audience",
+          "team": "Design",
+          "person": 1,
+          "status": 1,
+          "date": "2026-06-10",
+          "notes": "",
+          "items": [],
+          "assignee": "Maya Chen",
+          "version": 1,
+          "comments": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Growth experiments",
+      "context": "Northstar",
+      "workspace": "845d095028292641fc9a946dcf4a9e1e615aaccdc4e28dc49378e00f3e989943",
+      "owner": true,
+      "role": "Admin",
+      "teams": [
+        "Product",
+        "Design",
+        "Engineering",
+        "Marketing"
+      ],
+      "columns": [
+        "To do",
+        "In progress",
+        "In review",
+        "Done"
+      ],
+      "people": [
+        "Alex Morgan",
+        "Maya Chen",
+        "Noah Park",
+        "Olivia Reed",
+        "Leo Diaz"
+      ],
+      "cards": [
+        {
+          "id": 201,
+          "title": "Plan growth experiments",
+          "team": "Product",
+          "person": 0,
+          "status": 0,
+          "date": "2026-06-15",
+          "notes": "",
+          "items": [
+            {
+              "text": "Agree on scope",
+              "done": false
+            },
+            {
+              "text": "Prepare first draft",
+              "done": false
+            }
+          ],
+          "assignee": "Alex Morgan",
+          "version": 1,
+          "comments": []
+        },
+        {
+          "id": 202,
+          "title": "Research audience",
+          "team": "Design",
+          "person": 1,
+          "status": 1,
+          "date": "2026-06-10",
+          "notes": "",
+          "items": [],
+          "assignee": "Maya Chen",
+          "version": 1,
+          "comments": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Client portal",
+      "context": "Studio clients",
+      "workspace": "f6df48eab44e665d82380f2117d0c24793e3007067d7f30ee9b52d76e478c071",
+      "owner": true,
+      "role": "Admin",
+      "teams": [
+        "Product",
+        "Design",
+        "Engineering",
+        "Marketing"
+      ],
+      "columns": [
+        "To do",
+        "In progress",
+        "In review",
+        "Done"
+      ],
+      "people": [
+        "Alex Morgan",
+        "Maya Chen",
+        "Noah Park",
+        "Olivia Reed",
+        "Leo Diaz"
+      ],
+      "cards": [
+        {
+          "id": 301,
+          "title": "Plan client portal",
+          "team": "Product",
+          "person": 0,
+          "status": 0,
+          "date": "2026-06-15",
+          "notes": "",
+          "items": [
+            {
+              "text": "Agree on scope",
+              "done": false
+            },
+            {
+              "text": "Prepare first draft",
+              "done": false
+            }
+          ],
+          "assignee": "Alex Morgan",
+          "version": 1,
+          "comments": []
+        },
+        {
+          "id": 302,
+          "title": "Research audience",
+          "team": "Design",
+          "person": 1,
+          "status": 1,
+          "date": "2026-06-10",
+          "notes": "",
+          "items": [],
+          "assignee": "Maya Chen",
+          "version": 1,
+          "comments": []
+        }
+      ]
+    }
+  ],
+  "invites": [],
+  "inbox": [],
+  "keys": []
+}

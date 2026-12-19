@@ -1,0 +1,37 @@
+{
+  "name": "relay",
+  "version": "2.0.0",
+  "description": "",
+  "main": "server.mjs",
+  "scripts": {
+    "test": "node --test",
+    "start": "node start.mjs",
+    "preview": "node start.mjs --preview",
+    "schema": "node cloud/schema.mjs",
+    "migrate": "node cloud/migrate.mjs",
+    "test:cloud": "node --test cloud/check.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1193.0",
+    "@fontsource/inter": "^5.3.2",
+    "@google-cloud/storage": "^9.1.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@smithy/node-http-handler": "^4.14.2",
+    "bullmq": "^6.7.15",
+    "express": "^5.3.0",
+    "ioredis": "^6.2.0",
+    "lucide": "^1.94.0",
+    "pg": "^8.23.1",
+    "pg-connection-string": "^2.14.1",
+    "redis": "^6.4.0",
+    "ws": "^8.23.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}
